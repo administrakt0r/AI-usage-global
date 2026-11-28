@@ -3671,6 +3671,15 @@
       "published_on": "2026-11-28",
       "primary_entity": "Federal Communications Commission / SpaceX",
       "event_fingerprint": "fcc-approves-spacex-starmind-1m-orbital-data-center-satellites"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+      "normalized_url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow",
+      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+      "normalized_title": "federal state of vienna austria publishes new data center strategy",
+      "published_on": "2026-11-28",
+      "primary_entity": "City of Vienna / Vienna Business Agency / STRABAG Real Estate",
+      "event_fingerprint": "vienna-data-center-strategy-250mw-48mw-seestadt-aspern"
     }
   ],
   "version": 2,
