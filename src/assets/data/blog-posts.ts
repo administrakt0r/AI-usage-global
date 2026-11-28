@@ -7010,6 +7010,28 @@ export const blogPosts: BlogPost[] = [
       "low-Earth orbit solar power",
     ],
   }),
+  createPost({
+    id: 410,
+    title: "Vienna Sets 250MW Data Center Strategy With Grid and Heat Rules",
+    slug: "vienna-sets-250mw-data-center-strategy-with-grid-and-heat-rules",
+    description:
+      "Vienna adopts a 10-principle data center strategy as demand nears 250MW by 2030, tying projects to grid checks, closed-loop cooling, and district heat reuse.",
+    imageAlt:
+      "Urban power grid and district heating infrastructure supporting Vienna's 250MW data center capacity strategy",
+    publishedOn: "2026-11-28",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Vienna data center strategy",
+      "Seestadt Aspern 48MW",
+      "Wiener Netze grid capacity",
+      "Wien Energie district heating",
+      "closed-loop cooling water",
+      "Austria AI infrastructure",
+      "EcoAustria",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
