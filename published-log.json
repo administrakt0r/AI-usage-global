@@ -3689,6 +3689,15 @@
       "published_on": "2026-11-29",
       "primary_entity": "Northern Territory Government / Energy North / Beetaloo Digital / Central Land Council",
       "event_fingerprint": "northern-territory-farmers-traditional-owners-alliance-2gw-beetaloo-1gw-ares-10b-singleton"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+      "normalized_url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany",
+      "title": "Construction begins on AI data center for Leipzig University, Germany",
+      "normalized_title": "construction begins on ai data center for leipzig university germany",
+      "published_on": "2026-11-29",
+      "primary_entity": "Leipzig University / Free State of Saxony",
+      "event_fingerprint": "leipzig-university-kirzl-53m-ai-data-center-construction-begins"
     }
   ],
   "version": 2,

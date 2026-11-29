@@ -7054,6 +7054,28 @@ export const blogPosts: BlogPost[] = [
       "Australia AI water footprint",
     ],
   }),
+  createPost({
+    id: 412,
+    title: "Leipzig University Builds €53M AI Data Center With Heat Reuse",
+    slug: "leipzig-university-builds-53m-ai-data-center-with-heat-reuse",
+    description:
+      "Leipzig University begins building its €53M KIRZL AI data center in Saxony, pairing up to 4.5MW of modular compute with district heat recovery.",
+    imageAlt:
+      "Three-story academic AI data center building and district heating infrastructure at the Alte Messe campus in Leipzig, Germany",
+    publishedOn: "2026-11-29",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Leipzig University",
+      "KIRZL AI data center",
+      "Alte Messe Leipzig",
+      "Coal Regions Investment Act",
+      "district heating reuse",
+      "Saxony AI compute",
+      "4.5MW data center",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
