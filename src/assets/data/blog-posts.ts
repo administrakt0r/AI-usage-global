@@ -7032,6 +7032,28 @@ export const blogPosts: BlogPost[] = [
       "EcoAustria",
     ],
   }),
+  createPost({
+    id: 411,
+    title: "Northern Territory Alliance Opposes 2GW AI Gas and Water Buildout",
+    slug: "northern-territory-alliance-opposes-2gw-ai-gas-and-water-buildout",
+    description:
+      "Farmers and Traditional Owners in Australia's Northern Territory unite against 2GW and 1GW gas-and-water AI data center proposals near Katherine and Darwin.",
+    imageAlt:
+      "Groundwater aquifer and gas-backed power infrastructure threatened by proposed 2GW and 1GW AI data centers across Australia's Northern Territory",
+    publishedOn: "2026-11-29",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Northern Territory data centers",
+      "Beetaloo Digital 2GW",
+      "Project Ares 1GW",
+      "Singleton Station water",
+      "Central Land Council",
+      "Beetaloo Basin gas",
+      "Australia AI water footprint",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
