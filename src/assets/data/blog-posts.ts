@@ -7076,6 +7076,28 @@ export const blogPosts: BlogPost[] = [
       "4.5MW data center",
     ],
   }),
+  createPost({
+    id: 413,
+    title: "Gazprom Targets 400MW Data Center Power From Idle Gas Compressors",
+    slug: "gazprom-targets-400mw-data-center-power-from-idle-gas-compressors",
+    description:
+      "Gazprom plans 400MW of pilot power plants at idle gas compressor stations in Russia to supply data centers as demand heads toward 15GW by 2030.",
+    imageAlt:
+      "Industrial natural gas compressor station and turbine power generation infrastructure supplying electricity to data centers in Russia",
+    publishedOn: "2026-11-30",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Gazprom data center power",
+      "idle gas compressor conversion",
+      "Russia 15GW data center demand",
+      "400MW pilot power plants",
+      "Yamal-Europe Nord Stream stranded gas",
+      "Moscow grid power shortage",
+      "Russian Energy Ministry",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

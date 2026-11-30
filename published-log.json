@@ -3698,6 +3698,15 @@
       "published_on": "2026-11-29",
       "primary_entity": "Leipzig University / Free State of Saxony",
       "event_fingerprint": "leipzig-university-kirzl-53m-ai-data-center-construction-begins"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/gazprom-floats-plans-to-turn-idle-gas-compressor-stations-into-power-plants-for-data-centers/",
+      "normalized_url": "https://datacenterdynamics.com/en/news/gazprom-floats-plans-to-turn-idle-gas-compressor-stations-into-power-plants-for-data-centers",
+      "title": "Gazprom floats plans to turn idle gas compressor stations into power plants for data centers",
+      "normalized_title": "gazprom floats plans to turn idle gas compressor stations into power plants for data centers",
+      "published_on": "2026-11-30",
+      "primary_entity": "Gazprom / Russian Ministry of Energy",
+      "event_fingerprint": "gazprom-400mw-idle-gas-compressor-data-center-power-plants"
     }
   ],
   "version": 2,
