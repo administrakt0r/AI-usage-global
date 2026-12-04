@@ -7120,6 +7120,28 @@ export const blogPosts: BlogPost[] = [
       "Data for Good Hubblo",
     ],
   }),
+  createPost({
+    id: 415,
+    title: "UN Human Rights Complaint Targets OpenAI Over Projected 116 MtCO2e Emissions",
+    slug: "un-human-rights-complaint-targets-openai-116mt-emissions",
+    description:
+      "ClientEarth and Leitmotiv file a UN Human Rights Council complaint warning OpenAI's 2026 to 2030 expansion could add 115.78 million tonnes of CO2e without a climate plan.",
+    imageAlt:
+      "Hyperscale AI data center emissions and carbon accounting chart reflecting UN human rights complaint against OpenAI",
+    publishedOn: "2026-12-04",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "OpenAI emissions",
+      "ClientEarth UN complaint",
+      "Leitmotiv AI carbon",
+      "116 MtCO2e",
+      "UN Human Rights Council",
+      "AI climate disclosure",
+      "Scope 3 emissions",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
