@@ -7142,6 +7142,28 @@ export const blogPosts: BlogPost[] = [
       "Scope 3 emissions",
     ],
   }),
+  createPost({
+    id: 416,
+    title: "Sweden Pauses 50 MW Grid Connection Decisions as Data Center Queue Hits 26.7 GW",
+    slug: "sweden-pauses-50mw-grid-connections-data-center-surge",
+    description:
+      "Svenska kraftnät halts new grid connection decisions for 50 MW-plus loads through June 2027 as data center demand pushes Sweden's queue to 26.7 GW.",
+    imageAlt:
+      "High-voltage electrical transmission towers and substation grid infrastructure in Sweden amid data center power demand surge",
+    publishedOn: "2026-12-04",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Svenska kraftnät",
+      "Sweden grid pause",
+      "50 MW data center",
+      "26.7 GW queue",
+      "Nordic data center power",
+      "grid connection moratorium",
+      "Sweden electricity demand",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
