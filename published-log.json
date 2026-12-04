@@ -3707,6 +3707,15 @@
       "published_on": "2026-11-30",
       "primary_entity": "Gazprom / Russian Ministry of Energy",
       "event_fingerprint": "gazprom-400mw-idle-gas-compressor-data-center-power-plants"
+    },
+    {
+      "canonical_url": "https://www.investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+      "normalized_url": "https://investigate-europe.eu/posts/europes-data-centre-plans-could-hike-electricity-use-tenfold-erasing-renewable-gains-",
+      "title": "Revealed: Europe’s data centre plans could hike electricity use tenfold, erasing renewable gains",
+      "normalized_title": "revealed europes data centre plans could hike electricity use tenfold erasing renewable gains",
+      "published_on": "2026-12-04",
+      "primary_entity": "Investigate Europe / Data for Good / Hubblo",
+      "event_fingerprint": "investigate-europe-blackout-32-countries-2900-datacenters-733twh-130mt"
     }
   ],
   "version": 2,
