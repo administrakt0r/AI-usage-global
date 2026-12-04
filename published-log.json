@@ -3725,6 +3725,15 @@
       "published_on": "2026-12-04",
       "primary_entity": "OpenAI / ClientEarth / Leitmotiv",
       "event_fingerprint": "clientearth-leitmotiv-un-human-rights-complaint-openai-116mt-emissions"
+    },
+    {
+      "canonical_url": "https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen",
+      "normalized_url": "https://svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen",
+      "title": "Sweden Pauses 50 MW Grid Connection Decisions as Data Center Queue Hits 26.7 GW",
+      "normalized_title": "sweden pauses 50 mw grid connection decisions as data center queue hits 267 gw",
+      "published_on": "2026-12-04",
+      "primary_entity": "Svenska kraftnät",
+      "event_fingerprint": "svenska-kraftnat-sweden-50mw-grid-connection-pause-2027"
     }
   ],
   "version": 2,
