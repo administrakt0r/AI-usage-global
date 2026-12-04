@@ -7098,6 +7098,28 @@ export const blogPosts: BlogPost[] = [
       "Russian Energy Ministry",
     ],
   }),
+  createPost({
+    id: 414,
+    title: "Europe Data Center Buildout Could Hike Power Use Tenfold to 733 TWh",
+    slug: "europe-data-center-buildout-could-hike-power-use-tenfold-733twh",
+    description:
+      "Investigate Europe maps 2,900 data centers across 32 countries, finding planned AI capacity could raise electricity use to 733 TWh and emissions eightfold.",
+    imageAlt:
+      "European electrical grid transmission lines and hyperscale data center cooling infrastructure amid rising AI power demand",
+    publishedOn: "2026-12-04",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Europe data center emissions",
+      "Investigate Europe Blackout",
+      "733 TWh electricity demand",
+      "130 million tonnes CO2",
+      "European water stress data centers",
+      "Cloud and AI Development Act",
+      "Data for Good Hubblo",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
