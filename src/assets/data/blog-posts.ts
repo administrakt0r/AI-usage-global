@@ -7164,6 +7164,28 @@ export const blogPosts: BlogPost[] = [
       "Sweden electricity demand",
     ],
   }),
+  createPost({
+    id: 417,
+    title: "Texas PUC Approves 366 MW Natural Gas Plant for Meta El Paso Data Center",
+    slug: "texas-puc-approves-el-paso-electric-366mw-gas-plant-meta",
+    description:
+      "Texas regulators approve El Paso Electric's $499.8M McCloud natural gas plant to supply islanded bridge power for Meta's El Paso AI data center under strict ratepayer protections.",
+    imageAlt:
+      "Modular natural gas power generators and electrical substation equipment supplying a hyperscale data center campus in West Texas",
+    publishedOn: "2026-12-05",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "El Paso Electric",
+      "Texas PUC",
+      "McCloud Generation Facility",
+      "Meta data center",
+      "366 MW gas plant",
+      "Enchanted Rock",
+      "bridge power",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
