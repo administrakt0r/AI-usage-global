@@ -3734,6 +3734,15 @@
       "published_on": "2026-12-04",
       "primary_entity": "Svenska kraftnät",
       "event_fingerprint": "svenska-kraftnat-sweden-50mw-grid-connection-pause-2027"
+    },
+    {
+      "canonical_url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+      "normalized_url": "https://utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+      "title": "Texas PUC Approves 366 MW Natural Gas Plant for Meta El Paso Data Center",
+      "normalized_title": "texas puc approves 366 mw natural gas plant for meta el paso data center",
+      "published_on": "2026-12-05",
+      "primary_entity": "El Paso Electric / Meta / PUCT",
+      "event_fingerprint": "texas-puc-el-paso-electric-mccloud-366mw-gas-plant-meta"
     }
   ],
   "version": 2,
