@@ -7186,6 +7186,28 @@ export const blogPosts: BlogPost[] = [
       "bridge power",
     ],
   }),
+  createPost({
+    id: 418,
+    slug: "sustainable-ai-group-finds-model-development-drives-62-of-ai-output-energy",
+    title: "Sustainable AI Group Finds Model Development Drives 62% of AI Output Energy",
+    description:
+      "Audited 2025 Anthropic data shows 1.6 units of model development compute per unit of customer serving, meaning inference-only calculators omit most of AI's energy footprint.",
+    imageAlt:
+      "Server racks and power metering displays illustrating model development and inference energy accounting",
+    publishedOn: "2026-12-05",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Sustainable AI Group",
+      "Beyond Inference",
+      "AI energy accounting",
+      "Anthropic",
+      "model development",
+      "inference energy",
+      "CLEER",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

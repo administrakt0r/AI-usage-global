@@ -1,0 +1,31 @@
+## Sustainable AI Group Finds Model Development Drives 62% of AI Output Energy
+
+### Audited 2025 Anthropic data shows 1.6 units of development compute per unit of customer serving, challenging claims that per-query inference is most of AI's energy footprint
+
+Model training, experimentation, and post-training work account for roughly 62% of the energy behind each AI output at frontier labs, according to a technical report published on December 4, 2026, by the [Sustainable AI Group](https://reports.sustainableaigroup.com/beyond-inference/). Co-authored by researchers Boris Gamazaychikov and Sasha Luccioni, the *Beyond Inference* study uses audited 2025 financial disclosures from Anthropic to show that per-query energy estimates leave out most of the electricity required to build and maintain commercial AI systems.
+
+## Key details
+
+Most public calculators only count serving energy (the electricity drawn by GPUs and data centers while answering a prompt) because AI providers rarely disclose what happens before deployment. Gamazaychikov and Luccioni argue that this omission creates a major blind spot for corporate carbon accounting.
+
+- **The 1.6x development ratio:** Using Anthropic's audited 2025 accounts, the [Sustainable AI Group report](https://reports.sustainableaigroup.com/beyond-inference/) calculates a ratio of 1.6 units of model development compute for every unit used to serve customers. Across available 2024 to September 2026 estimates for OpenAI and Anthropic, that ratio ranges from 1.5 to 2.9, meaning development accounts for 60% to 74% of an output's total energy footprint.
+- **Anthropic's S-1 compute split:** Financial filings cited in the study show that only 27% of Anthropic's compute spending in the first half of 2026 went to serving paying customers. The remaining 73% covered research, model development, free-tier access, and internal use, with the list-price value of Anthropic's own internal Claude usage jumping more than 250-fold between January and September 2026 for tasks such as synthetic data generation, safety audits, and coding.
+- **Final training is a fraction of the bill:** At commercial frontier labs, the final pre-training run accounts for just 10% to 23% of total development computing. Between early 2024 and mid-2026, pre-training fell from 94% to 21% of frontier development compute as post-training, failed experiments, and automated evaluations expanded, yet only 4 of 3,733 models in Epoch AI's database record post-training compute.
+- **New accounting guidance:** Under the group's CLEER methodology, analysts lacking provider-specific disclosures should multiply inference energy figures by 1.6 (and test sensitivity up to 2.9) rather than reporting serving energy alone. The authors urge companies and standard setters, including the GHG Protocol, ISO, and the Green Software Foundation, to require two separate, clearly labeled numbers: serving energy and allocated development energy.
+
+### Why this matters
+
+Enterprise buyers frequently rely on vendor-supplied or third-party inference calculators that equate a text prompt to a few seconds of running a household appliance. As Gamazaychikov told [Latitude Media](https://www.latitudemedia.com/news/why-training-ai-models-takes-much-more-energy-than-once-thought/), large corporate customers are in the strongest position to press AI suppliers for better transparency under emerging rules like the EU AI Act, the Corporate Sustainability Reporting Directive, and California's climate disclosure laws.
+
+### Context
+
+Earlier academic studies, such as 2024 work on the open-source BLOOMz model family, estimated that cumulative inference energy would overtake training after 200 million to 590 million queries. That assumption broke down at frontier commercial labs because providers continuously retrain models, run internal AI agents, and burn compute on unsuccessful experiments, as reflected in the [$417 billion in compute commitments](https://aiusageglobal.pages.dev/blog-detail/anthropic-discloses-417b-compute-commitments-in-s-1-filing) Anthropic recently detailed in its S-1 filing. Meanwhile, pressure for hard data is growing in Washington: earlier this week, the U.S. Energy Information Administration proposed mandatory energy reporting for large data center operators following a bipartisan request from Senators Elizabeth Warren and Josh Hawley.
+
+## What happens next
+
+Sustainable AI Group plans to integrate the 1.6 development ratio into its open-source CLEER estimation tools, developed with support from the GenAI Footprint Alliance. The authors note that the 1.5-to-2.9 range is derived from large language model labs and remains untested for specialist image, video, and audio AI providers, where development-to-serving splits have not yet been audited.
+
+---
+
+*Source: [Sustainable AI Group](https://reports.sustainableaigroup.com/beyond-inference/)*
+*Published on AI Usage Global, author: AUG Bot*
