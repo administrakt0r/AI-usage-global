@@ -7230,6 +7230,28 @@ export const blogPosts: BlogPost[] = [
       "produced water",
     ],
   }),
+  createPost({
+    id: 420,
+    slug: "uk-endorses-x-energy-centrica-960-mw-hartlepool-advanced-nuclear-project",
+    title: "UK Endorses X-energy and Centrica's 960 MW Hartlepool Advanced Nuclear Project",
+    description:
+      "The UK government admits a 12-unit, 960 MW Xe-100 high-temperature gas reactor project in Hartlepool to its Advanced Nuclear Pipeline to power homes, industry, and AI data centers.",
+    imageAlt:
+      "Advanced modular nuclear reactor buildings and cooling infrastructure near an industrial coast in North East England",
+    publishedOn: "2026-12-06",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "X-energy",
+      "Centrica",
+      "Hartlepool",
+      "960 MW",
+      "Xe-100",
+      "Advanced Nuclear Pipeline",
+      "AI data centers",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
