@@ -7208,6 +7208,28 @@ export const blogPosts: BlogPost[] = [
       "CLEER",
     ],
   }),
+  createPost({
+    id: 419,
+    slug: "vistra-diamondback-and-helix-launch-486-mw-gas-powered-ai-campus-in-west-texas",
+    title: "Vistra, Diamondback, and Helix Launch 486 MW Gas-Powered AI Campus in West Texas",
+    description:
+      "A $2.3 billion joint venture at Bryant Ranch near Midland pairs 486 MW of islanded Permian natural gas and battery storage with treated oilfield water for a frontier AI lab.",
+    imageAlt:
+      "Natural gas turbines, battery storage containers, and water recycling pipes at a West Texas AI data center campus",
+    publishedOn: "2026-12-06",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Vistra",
+      "Diamondback Energy",
+      "Helix Digital Infrastructure",
+      "Bryant Ranch",
+      "486 MW",
+      "ERCOT",
+      "produced water",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
