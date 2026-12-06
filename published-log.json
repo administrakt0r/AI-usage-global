@@ -3761,6 +3761,15 @@
       "published_on": "2026-12-06",
       "primary_entity": "Vistra / Diamondback Energy / Helix Digital Infrastructure",
       "event_fingerprint": "vistra-diamondback-helix-bryant-ranch-486mw-west-texas-ai-campus"
+    },
+    {
+      "canonical_url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
+      "normalized_url": "https://gov.uk/government/news/next-generation-nuclear-project-endorsed",
+      "title": "UK Endorses X-energy and Centrica's 960 MW Hartlepool Advanced Nuclear Project",
+      "normalized_title": "uk endorses x energy and centrica s 960 mw hartlepool advanced nuclear project",
+      "published_on": "2026-12-06",
+      "primary_entity": "X-energy / Centrica / UK DESNZ",
+      "event_fingerprint": "uk-desnz-endorses-x-energy-centrica-hartlepool-960mw-xe100-amr"
     }
   ],
   "version": 2,
