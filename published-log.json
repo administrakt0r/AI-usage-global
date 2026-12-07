@@ -3779,6 +3779,15 @@
       "published_on": "2026-12-07",
       "primary_entity": "Illinois General Assembly / Illinois Clean Jobs Coalition",
       "event_fingerprint": "illinois-power-act-veto-session-stalls-moratorium-push-dec-2026"
+    },
+    {
+      "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+      "normalized_url": "https://theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+      "title": "Foxglove Challenges Houghton Regis Data Centre Approval Over 117,000-Tonne Carbon Footprint",
+      "normalized_title": "foxglove challenges houghton regis data centre approval over 117 000 tonne carbon footprint",
+      "published_on": "2026-12-07",
+      "primary_entity": "Foxglove / Central Bedfordshire Council / Amazon Data Services Limited",
+      "event_fingerprint": "foxglove-judicial-review-houghton-regis-datacentre-co2-dec-2026"
     }
   ],
   "version": 2,

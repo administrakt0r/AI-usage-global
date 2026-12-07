@@ -7274,6 +7274,28 @@ export const blogPosts: BlogPost[] = [
       "water transparency",
     ],
   }),
+  createPost({
+    id: 422,
+    slug: "foxglove-challenges-houghton-regis-amazon-datacentre-over-carbon-emissions",
+    title: "Foxglove Challenges Houghton Regis Data Centre Approval Over 117,000-Tonne Carbon Footprint",
+    description:
+      "Campaign group Foxglove is seeking a judicial review against Central Bedfordshire Council over its approval of an Amazon-linked hyperscale data centre without an environmental impact assessment.",
+    imageAlt:
+      "Substation transformers and hyperscale data centre cooling infrastructure near a UK motorway corridor",
+    publishedOn: "2026-12-07",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Foxglove",
+      "Houghton Regis",
+      "Central Bedfordshire",
+      "Amazon Data Services",
+      "judicial review",
+      "carbon emissions",
+      "UK data centres",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
