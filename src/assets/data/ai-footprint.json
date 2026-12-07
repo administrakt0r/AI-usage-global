@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastReviewed": "2026-11-30",
+  "lastReviewed": "2026-12-07",
   "estimateYear": 2026,
   "reviewedBy": "AUG Bot",
   "methodology": "Annual figures are AUG estimates for the estimate year, derived from the cited studies by applying each study's published growth path to its latest measured year. Low and high bounds keep the spread between independent studies instead of hiding it. Live counters divide the annual central figure evenly across the year, so they illustrate scale and are not real-time metering.",
@@ -260,6 +260,10 @@
     },
     {
       "date": "2026-11-30",
+      "note": "Reviewed: no new primary data, figures unchanged."
+    },
+    {
+      "date": "2026-12-07",
       "note": "Reviewed: no new primary data, figures unchanged."
     }
   ]
