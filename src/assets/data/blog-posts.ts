@@ -7252,6 +7252,28 @@ export const blogPosts: BlogPost[] = [
       "AI data centers",
     ],
   }),
+  createPost({
+    id: 421,
+    slug: "illinois-power-act-stalls-veto-session-moratorium-push",
+    title: "Illinois POWER Act Stalls in Veto Session, Prompting Moratorium Push Ahead of 2027",
+    description:
+      "Illinois lawmakers adjourned the fall veto session without passing the 638-page POWER Act on data center water, grid, and diesel rules, prompting advocates to call for a moratorium.",
+    imageAlt:
+      "High-voltage transmission lines and substation infrastructure serving regional data center corridors in Illinois",
+    publishedOn: "2026-12-07",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Illinois",
+      "POWER Act",
+      "SB 4016",
+      "data center moratorium",
+      "Illinois Clean Jobs Coalition",
+      "ComEd",
+      "water transparency",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
