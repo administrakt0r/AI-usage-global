@@ -3788,6 +3788,15 @@
       "published_on": "2026-12-07",
       "primary_entity": "Foxglove / Central Bedfordshire Council / Amazon Data Services Limited",
       "event_fingerprint": "foxglove-judicial-review-houghton-regis-datacentre-co2-dec-2026"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+      "normalized_url": "https://datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center",
+      "title": "Norwegian State Administrator Voids Permit for GreenScale's €2.4bn Tonstad Data Center",
+      "normalized_title": "norwegian state administrator voids permit for greenscale s 2 4bn tonstad data center",
+      "published_on": "2026-12-08",
+      "primary_entity": "GreenScale / Sirdal Municipality / Statsforvalteren i Agder",
+      "event_fingerprint": "norway-agder-voids-tonstad-datapark-300mw-permit-2026-12"
     }
   ],
   "version": 2,
