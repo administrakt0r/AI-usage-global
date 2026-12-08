@@ -7362,6 +7362,28 @@ export const blogPosts: BlogPost[] = [
       "Chad Seely",
     ],
   }),
+  createPost({
+    id: 426,
+    slug: "digital-realty-acquires-neuss-smelter-site-for-264mw-data-center",
+    title: "Digital Realty Buys 65-Acre Former Aluminum Smelter Site in Germany for 264MW Data Center",
+    description:
+      "Digital Realty agreed to buy 65 acres at Speira's former Rheinwerk aluminum electrolysis site in Neuss, Germany, to build a three-building, 264 MW data center campus starting in 2029.",
+    imageAlt:
+      "Industrial electrical substation and data center campus buildings on a redeveloped manufacturing site in western Germany",
+    publishedOn: "2026-12-08",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Digital Realty",
+      "Speira",
+      "Neuss Germany",
+      "264 MW data center",
+      "Rheinwerk",
+      "aluminum smelter",
+      "Rhine-Ruhr grid",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

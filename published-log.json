@@ -3815,6 +3815,15 @@
       "published_on": "2026-12-08",
       "primary_entity": "ERCOT / Texas Data Centers / PUCT",
       "event_fingerprint": "ercot-texas-data-centers-6-of-465-voluntary-energy-water-disclosure-2026-12"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+      "normalized_url": "https://datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center",
+      "title": "Digital Realty Buys 65-Acre Former Aluminum Smelter Site in Germany for 264MW Data Center",
+      "normalized_title": "digital realty buys 65 acre former aluminum smelter site in germany for 264mw data center",
+      "published_on": "2026-12-08",
+      "primary_entity": "Digital Realty / Speira",
+      "event_fingerprint": "digital-realty-neuss-speira-65-acre-264mw-data-center-2026-12"
     }
   ],
   "version": 2,
