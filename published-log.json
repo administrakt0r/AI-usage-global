@@ -3806,6 +3806,15 @@
       "published_on": "2026-12-08",
       "primary_entity": "U.S. Fish and Wildlife Service / Project Marvel / Birmingham darter",
       "event_fingerprint": "usfws-birmingham-darter-90-day-finding-bessemer-project-marvel-2026-12"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/",
+      "normalized_url": "https://datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session",
+      "title": "Only Six of 465 Texas Data Centers Agree to Publicly Disclose Energy and Water Use",
+      "normalized_title": "only six of 465 texas data centers agree to publicly disclose energy and water use",
+      "published_on": "2026-12-08",
+      "primary_entity": "ERCOT / Texas Data Centers / PUCT",
+      "event_fingerprint": "ercot-texas-data-centers-6-of-465-voluntary-energy-water-disclosure-2026-12"
     }
   ],
   "version": 2,
