@@ -7296,6 +7296,28 @@ export const blogPosts: BlogPost[] = [
       "UK data centres",
     ],
   }),
+  createPost({
+    id: 423,
+    slug: "norwegian-state-administrator-voids-greenscale-tonstad-data-center-permit",
+    title: "Norwegian State Administrator Voids Permit for GreenScale's €2.4bn Tonstad Data Center",
+    description:
+      "The County Governor of Agder overturned Sirdal Municipality's 2024 zoning approval for GreenScale's 300 MW Tonstad DataPark after finding officials skipped a mandatory environmental impact assessment.",
+    imageAlt:
+      "High-voltage hydropower transmission substation and wooded valley terrain in southern Norway",
+    publishedOn: "2026-12-08",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "GreenScale",
+      "Tonstad DataPark",
+      "Sirdal",
+      "Statsforvalteren i Agder",
+      "Norway data center",
+      "environmental impact assessment",
+      "300 MW",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
