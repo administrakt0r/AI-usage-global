@@ -3797,6 +3797,15 @@
       "published_on": "2026-12-08",
       "primary_entity": "GreenScale / Sirdal Municipality / Statsforvalteren i Agder",
       "event_fingerprint": "norway-agder-voids-tonstad-datapark-300mw-permit-2026-12"
+    },
+    {
+      "canonical_url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
+      "normalized_url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status",
+      "title": "USFWS Advances Endangered Species Review for Fish Threatened by 1.2GW Alabama Data Center",
+      "normalized_title": "usfws advances endangered species review for fish threatened by 1 2gw alabama data center",
+      "published_on": "2026-12-08",
+      "primary_entity": "U.S. Fish and Wildlife Service / Project Marvel / Birmingham darter",
+      "event_fingerprint": "usfws-birmingham-darter-90-day-finding-bessemer-project-marvel-2026-12"
     }
   ],
   "version": 2,

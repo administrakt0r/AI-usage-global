@@ -7318,6 +7318,28 @@ export const blogPosts: BlogPost[] = [
       "300 MW",
     ],
   }),
+  createPost({
+    id: 424,
+    slug: "usfws-advances-birmingham-darter-protection-near-1-2gw-alabama-data-center",
+    title: "USFWS Advances Endangered Species Review for Fish Threatened by 1.2GW Alabama Data Center",
+    description:
+      "The U.S. Fish and Wildlife Service found substantial evidence that the Birmingham darter may warrant Endangered Species Act protection, citing habitat loss near Bessemer's 1,200 MW Project Marvel data center.",
+    imageAlt:
+      "Forested creek watershed and cleared industrial land near a hyperscale data center site in Jefferson County, Alabama",
+    publishedOn: "2026-12-08",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Birmingham darter",
+      "USFWS",
+      "Endangered Species Act",
+      "Project Marvel",
+      "Bessemer Alabama",
+      "1200 MW data center",
+      "Little Blue Creek",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
