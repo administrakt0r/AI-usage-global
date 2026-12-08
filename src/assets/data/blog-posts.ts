@@ -7340,6 +7340,28 @@ export const blogPosts: BlogPost[] = [
       "Little Blue Creek",
     ],
   }),
+  createPost({
+    id: 425,
+    slug: "only-6-of-465-texas-data-centers-agree-to-disclose-energy-and-water-use",
+    title: "Only Six of 465 Texas Data Centers Agree to Publicly Disclose Energy and Water Use",
+    description:
+      "Only six of 465 audited Texas data center projects opted into public energy and water disclosure, prompting ERCOT to drop GPS coordinates and extend its deadline to December 15.",
+    imageAlt:
+      "Texas electrical substation and transmission lines serving large-scale data center facilities across the ERCOT grid",
+    publishedOn: "2026-12-08",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "ERCOT",
+      "Texas data centers",
+      "water disclosure",
+      "energy audit",
+      "474 GW queue",
+      "PUCT",
+      "Chad Seely",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
