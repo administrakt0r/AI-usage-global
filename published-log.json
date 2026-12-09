@@ -3833,6 +3833,15 @@
       "published_on": "2026-12-09",
       "primary_entity": "DayOne Data Centers / Municipality of Abrantes",
       "event_fingerprint": "dayone-pego-abrantes-portugal-5bn-440mw-data-center-2026-12"
+    },
+    {
+      "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "normalized_url": "https://theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+      "title": "Scotland Tightens Green Data Center Rules After £43.8bn Jobs Analysis",
+      "normalized_title": "scotland tightens green data center rules after 43 8bn jobs analysis",
+      "published_on": "2026-12-09",
+      "primary_entity": "Scottish Government / Scottish Enterprise",
+      "event_fingerprint": "scotland-green-datacenter-framework-43-8bn-jobs-analysis-2026-12"
     }
   ],
   "version": 2,
