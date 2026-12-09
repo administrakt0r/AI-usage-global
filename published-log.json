@@ -3824,6 +3824,15 @@
       "published_on": "2026-12-08",
       "primary_entity": "Digital Realty / Speira",
       "event_fingerprint": "digital-realty-neuss-speira-65-acre-264mw-data-center-2026-12"
+    },
+    {
+      "canonical_url": "https://dayonedc.com/markets/dayone-to-build-its-first-data-center-campus-in-portugal-revitalizing-an-industrial-site-in-pego-abrantes",
+      "normalized_url": "https://dayonedc.com/markets/dayone-to-build-its-first-data-center-campus-in-portugal-revitalizing-an-industrial-site-in-pego-abrantes",
+      "title": "DayOne Plans €5bn 440MW Data Center Campus at Former Coal Site in Portugal",
+      "normalized_title": "dayone plans 5bn 440mw data center campus at former coal site in portugal",
+      "published_on": "2026-12-09",
+      "primary_entity": "DayOne Data Centers / Municipality of Abrantes",
+      "event_fingerprint": "dayone-pego-abrantes-portugal-5bn-440mw-data-center-2026-12"
     }
   ],
   "version": 2,
