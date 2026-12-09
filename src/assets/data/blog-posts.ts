@@ -7384,6 +7384,28 @@ export const blogPosts: BlogPost[] = [
       "Rhine-Ruhr grid",
     ],
   }),
+  createPost({
+    id: 427,
+    slug: "dayone-plans-5bn-440mw-data-center-portugal-pego",
+    title: "DayOne Plans €5bn 440MW Data Center Campus at Former Coal Site in Portugal",
+    description:
+      "Singapore-based DayOne Data Centers signed an agreement with Abrantes to build a €5 billion, 440 MW data center campus on 82 hectares in Pego, Portugal, using renewable power and waterless cooling starting in 2029.",
+    imageAlt:
+      "Data center campus and electrical substation infrastructure on a redeveloped industrial site in central Portugal",
+    publishedOn: "2026-12-09",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "DayOne Data Centers",
+      "Pego Portugal",
+      "Abrantes",
+      "440 MW data center",
+      "waterless cooling",
+      "coal site repurposing",
+      "renewable energy",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
