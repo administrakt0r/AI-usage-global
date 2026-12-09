@@ -7406,6 +7406,28 @@ export const blogPosts: BlogPost[] = [
       "renewable energy",
     ],
   }),
+  createPost({
+    id: 428,
+    slug: "scotland-tightens-green-data-center-rules-after-43-8bn-jobs-analysis",
+    title: "Scotland Tightens Green Data Center Rules After £43.8bn Jobs Analysis",
+    description:
+      "Scottish ministers launched a 26-week consultation requiring renewable power, minimal water use, and waste-heat recovery as a Scottish Enterprise evaluation projected one permanent job per £13.5 million invested.",
+    imageAlt:
+      "Scottish government energy and data center infrastructure policy consultation with renewable power grid context",
+    publishedOn: "2026-12-09",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Scotland data centers",
+      "Scottish Enterprise",
+      "National Data Centre Framework",
+      "renewable energy",
+      "water consumption",
+      "waste heat reuse",
+      "data center jobs",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
