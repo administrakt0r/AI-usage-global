@@ -7428,6 +7428,28 @@ export const blogPosts: BlogPost[] = [
       "data center jobs",
     ],
   }),
+  createPost({
+    id: 429,
+    slug: "openai-reports-033-wh-median-query-energy-use-49-water-drop",
+    title: "OpenAI Reports 0.33 Wh Median Query Energy Use, 49% Water Drop",
+    description:
+      "OpenAI's December 2026 inference study puts median query electricity at 0.33 Wh and onsite water at 0.002 mL, while heavy power-user workloads pull mean demand to 2.9 Wh and 0.97 mL.",
+    imageAlt:
+      "Data center water cooling and electricity metering metrics for AI inference workloads",
+    publishedOn: "2026-12-10",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "OpenAI",
+      "inference energy",
+      "data center water",
+      "power users",
+      "Codex",
+      "indirect water",
+      "carbon emissions",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

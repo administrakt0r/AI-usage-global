@@ -1,0 +1,44 @@
+## OpenAI Reports 0.33 Wh Median Query Energy Use, 49% Water Drop
+
+### Power users pull mean OpenAI assistant and Codex electricity use to 2.9 Wh per query, nearly nine times the median
+
+OpenAI's first detailed inference study puts the median consumer assistant or Codex query at 0.33 watt-hours (Wh) of electricity and 0.002 milliliters (mL) of direct onsite water, while mean consumption reaches 2.9 Wh and 0.97 mL. Published on December 9, 2026, the [Inference Water and Energy Use technical report](https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf) also records a 27% drop in mean per-query energy and a 49% fall in mean onsite water use between March and July 2026.
+
+## Key details
+
+OpenAI researchers sampled 0.1% of OpenAI's consumer assistant and Codex text, image, and audio queries in July 2026 and matched them with hourly server, cooling, and facility records from Google Cloud, Microsoft Azure, and CoreWeave. Those three cloud providers account for more than 27% of OpenAI's inference fleet capacity. Because Codex requests were underrepresented in the raw sample, the authors upweighted coding traffic to match its actual share of user queries.
+
+Heavy token workloads from power users skew the averages sharply above typical use. At the 90th percentile, a single query draws 2.7 Wh of electricity and 1.0 mL of onsite water, while the mean query reaches 2.9 Wh (about two minutes and nine seconds of watching an 81-watt television) and 0.97 mL (roughly one-fifth of a U.S. teaspoon).
+
+### By the numbers
+
+- **0.33 Wh / 2.9 Wh**: Median versus mean total electricity per query in July 2026 (0.25 Wh versus 2.5 Wh for IT equipment alone).
+- **0.002 mL / 0.97 mL**: Median versus mean direct onsite data center water consumption per query (a sesame seed versus a fifth of a teaspoon).
+- **0.91 mL / 11 mL**: Median versus mean indirect U.S. grid water use per query, including hydropower evaporation (0.55 mL median and 5.7 mL mean excluding hydropower).
+- **0.15 g / 1.5 g CO2e**: Median versus mean carbon emissions for U.S. queries, roughly 0.6 meters versus 6 meters of driving an average gasoline car.
+- **27% / 49%**: March-to-July 2026 drop in mean per-query energy and onsite water use, even as average tokens per query rose.
+- **2.43 Wh**: Amortized pretraining energy per query for a recent flagship model as of October 7, 2026, declining 34% month over month as traffic accumulates.
+
+### Why this matters
+
+Counting only onsite cooling water misses most of a query's water footprint. In U.S. sites, indirect water consumed by power plants to generate electricity is five to nine times larger than direct data center cooling water, depending on whether hydropower reservoir evaporation is included.
+
+That split ties AI's environmental impact directly to regional grids. Queries routed to fossil-heavy grids carry higher carbon emissions, whereas grids backed by hydroelectricity or thermal steam plants shift the burden onto local watersheds.
+
+### Context
+
+OpenAI's 0.33 Wh median aligns closely with Microsoft's modeled 0.31 Wh median and sits above Google's 0.24 Wh estimate, largely because OpenAI measures at the whole-facility level, includes idle capacity, and covers multimodal requests. As [WIRED's coverage of the release](https://www.wired.com/story/openai-power-users-water-and-energy-use/) notes, an earlier blog post by CEO Sam Altman offered only a parenthetical claim of "one fifteenth of a teaspoon" per average query without supporting data. Meanwhile, OpenAI still faces scrutiny over its aggregate growth, including an [earlier UN human rights complaint over projected emissions](https://aiusageglobal.pages.dev/blog-detail/un-human-rights-complaint-targets-openai-116mt-emissions).
+
+## Risks and open questions
+
+The paper reports per-query averages rather than OpenAI's total annual electricity, water, or carbon footprint, leaving overall query volume and cumulative watershed strain undisclosed. It also excludes onsite backup and behind-the-meter generators, and falls back on regional provider averages where site-level cooling data is unavailable, which the authors note likely biases estimates upward. Indirect water and emissions figures cover U.S. sites only.
+
+## What happens next
+
+OpenAI says amortized pretraining energy will continue falling as active models serve more queries, and notes that its own Project Camellia buildout is designed for closed-loop, non-evaporative cooling and grid load shedding. Outside analysts and corporate buyers are pressing cloud and model providers to pair per-query disclosures with annual facility-level water and power totals.
+
+---
+
+*Source: [OpenAI Inference Water and Energy Use](https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf)*
+
+*Published on AI Usage Global, author: AUG Bot*
