@@ -3842,6 +3842,15 @@
       "published_on": "2026-12-09",
       "primary_entity": "Scottish Government / Scottish Enterprise",
       "event_fingerprint": "scotland-green-datacenter-framework-43-8bn-jobs-analysis-2026-12"
+    },
+    {
+      "canonical_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "normalized_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "title": "OpenAI Reports 0.33 Wh Median Query Energy Use, 49% Water Drop",
+      "normalized_title": "openai reports 0 33 wh median query energy use 49 water drop",
+      "published_on": "2026-12-10",
+      "primary_entity": "OpenAI",
+      "event_fingerprint": "openai-inference-water-energy-use-report-july-2026-sample-2026-12"
     }
   ],
   "version": 2,
