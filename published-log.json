@@ -3851,6 +3851,15 @@
       "published_on": "2026-12-10",
       "primary_entity": "OpenAI",
       "event_fingerprint": "openai-inference-water-energy-use-report-july-2026-sample-2026-12"
+    },
+    {
+      "canonical_url": "https://escholarship.org/content/qt8927f4r4/qt8927f4r4.pdf",
+      "normalized_url": "https://escholarship.org/content/qt8927f4r4/qt8927f4r4.pdf",
+      "title": "US Data Centers Consume 104M Gallons Daily Across 857 Watersheds",
+      "normalized_title": "us data centers consume 104m gallons daily across 857 watersheds",
+      "published_on": "2026-12-11",
+      "primary_entity": "UC Riverside / Caltech",
+      "event_fingerprint": "ucr-caltech-1451-us-data-centers-104m-gallons-857-watersheds-2026-12"
     }
   ],
   "version": 2,

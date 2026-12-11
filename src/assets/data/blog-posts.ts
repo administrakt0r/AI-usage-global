@@ -7450,6 +7450,28 @@ export const blogPosts: BlogPost[] = [
       "carbon emissions",
     ],
   }),
+  createPost({
+    id: 430,
+    slug: "us-data-centers-consume-104m-gallons-daily-across-857-watersheds",
+    title: "US Data Centers Consume 104M Gallons Daily Across 857 Watersheds",
+    description:
+      "A UC Riverside and Caltech study featured in Nature estimates 1,451 U.S. data centers consumed nearly 104 million gallons of water per day in 2024 across 857 subwatersheds, potentially affecting 42.2 million downstream residents.",
+    imageAlt:
+      "U.S. subwatershed map and cooling water consumption metrics for 1,451 data centers",
+    publishedOn: "2026-12-11",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "data center water",
+      "UC Riverside",
+      "Nature",
+      "subwatersheds",
+      "indirect water",
+      "evaporative cooling",
+      "Pacific Institute",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
