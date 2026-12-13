@@ -7472,6 +7472,26 @@ export const blogPosts: BlogPost[] = [
       "Pacific Institute",
     ],
   }),
+  createPost({
+    id: 431,
+    slug: "ercot-audit-finds-177gw-of-planned-texas-data-centers-lack-tenants",
+    title: "ERCOT Audit Finds 177GW of Planned Texas Data Centers Lack Tenants",
+    description:
+      "ERCOT audit shows two-thirds of 429 planned Texas data centers requesting 177GW of grid power have no end-use customer under contract.",
+    imageAlt: "ERCOT audit of 177GW planned Texas data centers",
+    publishedOn: "2026-12-13",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "ERCOT",
+      "Texas power grid",
+      "data center interconnection",
+      "177 GW",
+      "Batch Zero",
+      "grid capacity",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
