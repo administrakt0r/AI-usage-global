@@ -7492,6 +7492,28 @@ export const blogPosts: BlogPost[] = [
       "grid capacity",
     ],
   }),
+  createPost({
+    id: 432,
+    slug: "coreweave-plans-192-5mw-ai-data-center-indiantown-florida",
+    title: "CoreWeave Plans 192.5MW AI Data Center on Florida Superfund Site",
+    description:
+      "CoreWeave plans a 192.5 MW closed-loop air-cooled AI data center in Indiantown, Florida, on a 146-acre former steel mill Superfund site.",
+    publishedOn: "2026-12-13",
+    readTime: 2,
+    featured: false,
+    category: AI_USAGE,
+    imageAlt:
+      "Power substation and industrial site representing CoreWeave's planned 192.5 MW AI data center in Indiantown, Florida",
+    keywords: [
+      "CoreWeave",
+      "Indiantown Florida",
+      "192.5 MW",
+      "Florida Power and Light",
+      "closed-loop cooling",
+      "Superfund site",
+      "AI data center",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
