@@ -3869,6 +3869,15 @@
       "published_on": "2026-12-13",
       "primary_entity": "ERCOT",
       "event_fingerprint": "ercot-texas-177gw-data-center-audit-no-end-use-customer"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "normalized_url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida",
+      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "normalized_title": "coreweave plans 192 5mw data center in indiantown florida",
+      "published_on": "2026-12-13",
+      "primary_entity": "CoreWeave",
+      "event_fingerprint": "coreweave-indiantown-florida-192-5mw-data-center-project-growler"
     }
   ],
   "version": 2,
