@@ -3878,6 +3878,15 @@
       "published_on": "2026-12-13",
       "primary_entity": "CoreWeave",
       "event_fingerprint": "coreweave-indiantown-florida-192-5mw-data-center-project-growler"
+    },
+    {
+      "canonical_url": "https://www.inquirer.com/south-jersey/dataone-microsoft-nebius-vineland-data-center-ai-lawsuit-20261202.html",
+      "normalized_url": "https://www.inquirer.com/south-jersey/dataone-microsoft-nebius-vineland-data-center-ai-lawsuit-20261202.html",
+      "title": "Vineland residents sue the companies behind a massive data center over ‘inescapable’ noise",
+      "normalized_title": "vineland residents sue the companies behind a massive data center over inescapable noise",
+      "published_on": "2026-12-14",
+      "primary_entity": "Microsoft / Nebius Group / DataOne USA",
+      "event_fingerprint": "vineland-microsoft-nebius-dataone-300mw-class-action-lawsuit"
     }
   ],
   "version": 2,
