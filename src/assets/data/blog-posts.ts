@@ -7514,6 +7514,28 @@ export const blogPosts: BlogPost[] = [
       "AI data center",
     ],
   }),
+  createPost({
+    id: 433,
+    slug: "vineland-residents-sue-microsoft-nebius-dataone-300mw-generators",
+    title:
+      "Vineland Residents Sue Microsoft, Nebius, and DataOne Over 300MW AI Data Center Generators",
+    description:
+      "New Jersey residents filed a federal class-action lawsuit against Microsoft, Nebius Group, and DataOne USA over 24/7 noise and vibrations from 62 gas generators at a 300MW AI data center campus.",
+    publishedOn: "2026-12-14",
+    readTime: 2,
+    featured: false,
+    category: AI_USAGE,
+    imageAlt:
+      "Vineland 300MW AI data center generator lawsuit cover graphic",
+    keywords: [
+      "Vineland AI data center lawsuit",
+      "Microsoft Nebius DataOne",
+      "300MW data center generators",
+      "New Jersey data center noise",
+      "Cumberland County data center",
+      "AI data center air permits",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
