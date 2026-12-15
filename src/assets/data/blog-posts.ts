@@ -7536,6 +7536,27 @@ export const blogPosts: BlogPost[] = [
       "AI data center air permits",
     ],
   }),
+  createPost({
+    id: 434,
+    slug: "wikimedia-hardware-costs-triple-to-13m-amid-ai-chip-crunch",
+    title: "Wikimedia Hardware Costs Triple to $13M Amid AI Chip Crunch",
+    description:
+      "The Wikimedia Foundation's annual server hardware spending tripled from $4M–$5M to $13M as AI data centers absorb global memory, processor, and storage supply.",
+    publishedOn: "2026-12-15",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    imageAlt:
+      "Wikimedia Foundation $13M hardware cost spike cover graphic",
+    keywords: [
+      "Wikimedia hardware costs",
+      "AI chip shortage",
+      "data center memory crunch",
+      "Wikipedia server infrastructure",
+      "AI scraper traffic",
+      "nonprofit compute costs",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

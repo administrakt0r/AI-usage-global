@@ -3887,6 +3887,15 @@
       "published_on": "2026-12-14",
       "primary_entity": "Microsoft / Nebius Group / DataOne USA",
       "event_fingerprint": "vineland-microsoft-nebius-dataone-300mw-class-action-lawsuit"
+    },
+    {
+      "canonical_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "normalized_url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "normalized_title": "skyrocketing hardware costs what this means for the wikimedia communities in 2027 and beyond",
+      "published_on": "2026-12-15",
+      "primary_entity": "Wikimedia Foundation",
+      "event_fingerprint": "wikimedia-hardware-costs-triple-13m-ai-chip-shortage"
     }
   ],
   "version": 2,
