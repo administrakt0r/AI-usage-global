@@ -7557,6 +7557,28 @@ export const blogPosts: BlogPost[] = [
       "nonprofit compute costs",
     ],
   }),
+  createPost({
+    id: 435,
+    slug: "us-lawmakers-propose-0-20-kwh-power-tax-on-500mw-ai-data-centers",
+    title:
+      "US Lawmakers Propose $0.20/kWh Power Tax on 500MW+ AI Data Centers",
+    description:
+      "US lawmakers introduced the Tax AI Data Centers Act on Dec. 15, proposing $0.10 to $0.20 per kWh power excise taxes on 20MW+ AI facilities to raise $440B.",
+    publishedOn: "2026-12-16",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    imageAlt:
+      "US lawmakers propose $0.20 per kWh power tax on 500MW+ AI data centers cover graphic",
+    keywords: [
+      "Tax AI Data Centers Act",
+      "AI data center electricity tax",
+      "500MW data center power",
+      "Elizabeth Warren data center bill",
+      "utility ratepayer protection",
+      "US grid demand",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
