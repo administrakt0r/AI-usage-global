@@ -3905,6 +3905,15 @@
       "published_on": "2026-12-16",
       "primary_entity": "US Congress / Elizabeth Warren / Brad Schneider",
       "event_fingerprint": "us-congress-tax-ai-data-centers-act-20mw-500mw-excise-tax"
+    },
+    {
+      "canonical_url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/",
+      "normalized_url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040",
+      "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+      "normalized_title": "georgia psc orders large load customers to cover additional fuel costs",
+      "published_on": "2026-12-17",
+      "primary_entity": "Georgia Public Service Commission / Georgia Power",
+      "event_fingerprint": "georgia-psc-docket-57171-large-load-fuel-cost-recovery"
     }
   ],
   "version": 2,
