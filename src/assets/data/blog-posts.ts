@@ -7579,6 +7579,27 @@ export const blogPosts: BlogPost[] = [
       "US grid demand",
     ],
   }),
+  createPost({
+    id: 436,
+    slug: "georgia-psc-data-center-fuel-costs",
+    title: "Georgia PSC orders data centers to cover more power fuel costs",
+    description:
+      "The Georgia Public Service Commission unanimously approved a Georgia Power agreement requiring data centers on Real Time Pricing to cover additional fuel overhead.",
+    publishedOn: "2026-12-17",
+    readTime: 2,
+    featured: false,
+    category: AI_USAGE,
+    imageAlt:
+      "Georgia PSC orders data centers to cover more power fuel costs cover graphic",
+    keywords: [
+      "Georgia PSC",
+      "Georgia Power",
+      "data center fuel costs",
+      "Real Time Pricing",
+      "Docket 57171",
+      "utility ratepayer protection",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
