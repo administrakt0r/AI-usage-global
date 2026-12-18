@@ -7600,6 +7600,27 @@ export const blogPosts: BlogPost[] = [
       "utility ratepayer protection",
     ],
   }),
+  createPost({
+    id: 437,
+    slug: "us-data-center-power-pollution-650-premature-deaths",
+    title: "U.S. Data Center Power Pollution Linked to 650 Premature Deaths",
+    description:
+      "A Grist analysis of an MIT grid study shows coal plants supplied 30% of U.S. data center power in 2023 but emitted 93% of its sulfur dioxide, exporting health impacts across state lines.",
+    imageAlt:
+      "Illustration of coal power plant emissions linked to U.S. data center electricity demand",
+    publishedOn: "2026-12-18",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "data center emissions",
+      "MIT air quality study",
+      "coal sulfur dioxide",
+      "PM2.5 health toll",
+      "PJM grid pollution",
+      "Virginia data center alley",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
