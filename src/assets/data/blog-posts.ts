@@ -7621,6 +7621,27 @@ export const blogPosts: BlogPost[] = [
       "Virginia data center alley",
     ],
   }),
+  createPost({
+    id: 438,
+    slug: "ai-global-co2-emissions-2040-nature-study",
+    title: "AI Could Add 11% to Cumulative Global CO2 by 2040, Study Warns",
+    description:
+      "An Imperial College London study in Nature Climate Change models AI adding up to 11% to cumulative global CO2 by 2040, or cutting emissions 1.4% with strong policy.",
+    imageAlt:
+      "Illustration of divergent global CO2 emissions trajectories from AI through 2040",
+    publishedOn: "2026-12-19",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "AI carbon emissions 2040",
+      "Nature Climate Change AI study",
+      "Imperial College London AI emissions",
+      "integrated assessment model AI",
+      "AI climate policy",
+      "global CO2 emissions AI",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
