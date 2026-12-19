@@ -7642,6 +7642,28 @@ export const blogPosts: BlogPost[] = [
       "global CO2 emissions AI",
     ],
   }),
+  createPost({
+    id: 439,
+    slug: "louisiana-psc-approves-entergy-gas-plants-meta-hyperion",
+    title:
+      "Louisiana Regulators Approve 5.2 GW of Gas Plants for Meta's Hyperion AI Campus",
+    description:
+      "The Louisiana Public Service Commission voted 4–1 to approve seven Entergy gas-fired units totaling 5,278 MW for Meta's Hyperion data center under Project Evest.",
+    imageAlt:
+      "Illustration of seven natural gas power units approved for Meta's Hyperion AI data center campus in Louisiana",
+    publishedOn: "2026-12-19",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Entergy Louisiana gas plants",
+      "Meta Hyperion AI data center",
+      "Project Evest LPSC",
+      "AI data center gas power",
+      "Louisiana Public Service Commission",
+      "5.2 GW data center power",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
