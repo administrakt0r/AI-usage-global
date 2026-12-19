@@ -3935,6 +3935,18 @@
       "normalized_url": "nature.com/articles/s41558-026-02793-9",
       "normalized_title": "ai could add 11% to cumulative global co2 by 2040 study warns",
       "topic": "emissions"
+    },
+    {
+      "slug": "louisiana-psc-approves-entergy-gas-plants-meta-hyperion",
+      "title": "Louisiana Regulators Approve 5.2 GW of Gas Plants for Meta's Hyperion AI Campus",
+      "published_on": "2026-12-19",
+      "primary_entity": "Louisiana Public Service Commission / Entergy Louisiana",
+      "event_fingerprint": "lpsc-approves-entergy-project-evest-5278mw-gas-meta-hyperion-2026-12-16",
+      "source_url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+      "canonical_url": "https://www.utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172/",
+      "normalized_url": "utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172",
+      "normalized_title": "louisiana regulators approve 5.2 gw of gas plants for metas hyperion ai campus",
+      "topic": "energy"
     }
   ],
   "version": 2,
