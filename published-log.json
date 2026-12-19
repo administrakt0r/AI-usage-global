@@ -3923,6 +3923,18 @@
       "published_on": "2026-12-18",
       "primary_entity": "MIT / Grist",
       "event_fingerprint": "mit-grist-us-data-center-power-pollution-650-premature-deaths-2023"
+    },
+    {
+      "slug": "ai-global-co2-emissions-2040-nature-study",
+      "title": "AI Could Add 11% to Cumulative Global CO2 by 2040, Study Warns",
+      "published_on": "2026-12-19",
+      "primary_entity": "Imperial College London",
+      "event_fingerprint": "nature-climate-change-ai-emissions-2040-11pct",
+      "source_url": "https://www.nature.com/articles/s41558-026-02793-9",
+      "canonical_url": "https://www.nature.com/articles/s41558-026-02793-9",
+      "normalized_url": "nature.com/articles/s41558-026-02793-9",
+      "normalized_title": "ai could add 11% to cumulative global co2 by 2040 study warns",
+      "topic": "emissions"
     }
   ],
   "version": 2,
