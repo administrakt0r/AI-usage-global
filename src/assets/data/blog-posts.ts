@@ -7664,6 +7664,27 @@ export const blogPosts: BlogPost[] = [
       "5.2 GW data center power",
     ],
   }),
+  createPost({
+    id: 440,
+    slug: "google-backed-400mw-gas-plant-with-carbon-capture-starts-construction",
+    title:
+      "Google-Backed 400MW Gas Plant With Carbon Capture Starts Construction",
+    description:
+      "Low Carbon Infrastructure broke ground on the 400MW Broadwing Energy Center in Decatur, Illinois, pairing gas turbines with carbon capture to supply Google data centers and ADM.",
+    imageAlt:
+      "Illustration of the 400MW Broadwing Energy Center gas plant with carbon capture under construction in Decatur, Illinois",
+    publishedOn: "2026-12-20",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Broadwing Energy Center",
+      "Google carbon capture gas plant",
+      "Decatur Illinois CCS",
+      "Low Carbon Infrastructure",
+      "AI data center carbon capture",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
