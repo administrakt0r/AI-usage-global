@@ -3947,6 +3947,18 @@
       "normalized_url": "utilitydive.com/news/louisiana-psc-approves-52-gw-entergy-gas-plants-for-meta-data-center-campu/886172",
       "normalized_title": "louisiana regulators approve 5.2 gw of gas plants for metas hyperion ai campus",
       "topic": "energy"
+    },
+    {
+      "slug": "google-backed-400mw-gas-plant-with-carbon-capture-starts-construction",
+      "title": "Google-Backed 400MW Gas Plant With Carbon Capture Starts Construction",
+      "published_on": "2026-12-20",
+      "primary_entity": "Low Carbon Infrastructure / Broadwing Energy Center",
+      "event_fingerprint": "broadwing-energy-center-decatur-il-400mw-gas-ccs-google-adm-2026-12",
+      "source_url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+      "canonical_url": "https://www.utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295/",
+      "normalized_url": "utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295",
+      "normalized_title": "google backed 400mw gas plant with carbon capture starts construction",
+      "topic": "emissions"
     }
   ],
   "version": 2,
