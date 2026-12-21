@@ -3959,6 +3959,15 @@
       "normalized_url": "utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295",
       "normalized_title": "google backed 400mw gas plant with carbon capture starts construction",
       "topic": "emissions"
+    },
+    {
+      "canonical_url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+      "normalized_url": "https://investor.vistracorp.com/news-events/news-releases/detail/348/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm",
+      "title": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM",
+      "normalized_title": "vistra amazon and x energy partner to advance development of 1 gigawatt advanced nuclear project in pjm",
+      "published_on": "2026-12-21",
+      "primary_entity": "Vistra / Amazon / X-energy",
+      "event_fingerprint": "vistra-amazon-x-energy-beaver-valley-960mw-smr-1872mw-ppa-2026-12-21"
     }
   ],
   "version": 2,
