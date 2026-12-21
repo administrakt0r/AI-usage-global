@@ -7685,6 +7685,28 @@ export const blogPosts: BlogPost[] = [
       "AI data center carbon capture",
     ],
   }),
+  createPost({
+    id: 441,
+    slug: "amazon-backs-960mw-x-energy-smr-plant-at-vistra-beaver-valley",
+    title:
+      "Amazon Backs 960MW X-energy SMR Plant at Vistra Beaver Valley",
+    description:
+      "Amazon, Vistra, and X-energy agreed to evaluate a 960MW SMR plant at Beaver Valley in Pennsylvania alongside a 20-year PPA for 1,872MW of existing nuclear power.",
+    imageAlt:
+      "Illustration of the proposed 960MW X-energy small modular reactor project at Vistra's Beaver Valley Nuclear Power Plant in Pennsylvania",
+    publishedOn: "2026-12-21",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Beaver Valley SMR",
+      "Amazon X-energy Vistra",
+      "960MW nuclear data center",
+      "Xe-100 Pennsylvania",
+      "PJM nuclear PPA",
+      "AI data center nuclear power",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
