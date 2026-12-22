@@ -7707,6 +7707,27 @@ export const blogPosts: BlogPost[] = [
       "AI data center nuclear power",
     ],
   }),
+  createPost({
+    id: 442,
+    slug: "nvidia-exits-sbti-after-hitting-2030-targets-as-scope-3-surges",
+    title:
+      "Nvidia Exits SBTi After Hitting 2030 Targets as Scope 3 Surges",
+    description:
+      "Nvidia withdrew from the Science Based Targets initiative after hitting its FY2030 operational and per-petaFLOP goals early, even as Scope 3 emissions rose 55% to 10.7M tCO2e.",
+    imageAlt:
+      "Illustration representing Nvidia exiting the Science Based Targets initiative while Scope 3 AI hardware emissions surge",
+    publishedOn: "2026-12-22",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Nvidia SBTi withdrawal",
+      "Nvidia Scope 3 emissions",
+      "AI chip carbon footprint",
+      "Science Based Targets initiative",
+      "GPU emissions intensity",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
