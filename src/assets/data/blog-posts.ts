@@ -7728,6 +7728,28 @@ export const blogPosts: BlogPost[] = [
       "GPU emissions intensity",
     ],
   }),
+  createPost({
+    id: 443,
+    slug: "beltline-energy-sues-yukon-over-1-1b-data-center-moratorium",
+    title:
+      "Beltline Energy Sues Yukon Over $1.1B Data Center Moratorium",
+    description:
+      "Beltline Energy subsidiary BLE Landholdings sued Yukon, Oklahoma, after the city passed a moratorium through July 2027 covering a $1.1B data center site.",
+    imageAlt:
+      "Illustration representing a federal lawsuit over Yukon, Oklahoma's data center moratorium and $1.1B hyperscale campus",
+    publishedOn: "2026-12-23",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Yukon Oklahoma data center moratorium",
+      "Beltline Energy lawsuit",
+      "BLE Landholdings LLC",
+      "data center water resources",
+      "hyperscale zoning lawsuit",
+      "Yukon Municipal Authority",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

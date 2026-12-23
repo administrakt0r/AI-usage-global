@@ -3977,6 +3977,15 @@
       "published_on": "2026-12-22",
       "primary_entity": "Nvidia",
       "event_fingerprint": "nvidia-sbti-withdrawal-scope-3-10-7m-tco2e-2026-12-22"
+    },
+    {
+      "canonical_url": "https://www.kgou.org/politics-and-government/2026-12-23/yukon-faces-lawsuit-after-data-center-moratorium",
+      "normalized_url": "https://www.kgou.org/politics-and-government/2026-12-23/yukon-faces-lawsuit-after-data-center-moratorium",
+      "title": "Yukon faces lawsuit after data center moratorium",
+      "normalized_title": "yukon faces lawsuit after data center moratorium",
+      "published_on": "2026-12-23",
+      "primary_entity": "Beltline Energy / BLE Landholdings LLC",
+      "event_fingerprint": "beltline-energy-sues-yukon-ok-data-center-moratorium-1-1b-2026-12-18"
     }
   ],
   "version": 2,
