@@ -3986,6 +3986,15 @@
       "published_on": "2026-12-23",
       "primary_entity": "Beltline Energy / BLE Landholdings LLC",
       "event_fingerprint": "beltline-energy-sues-yukon-ok-data-center-moratorium-1-1b-2026-12-18"
+    },
+    {
+      "canonical_url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+      "normalized_url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+      "title": "Energy Department Announces $4.3 Billion Loan for Fervo Energy, World's Largest Enhanced Geothermal Project",
+      "normalized_title": "energy department announces 4 3 billion loan for fervo energy worlds largest enhanced geothermal project",
+      "published_on": "2026-12-24",
+      "primary_entity": "U.S. Department of Energy / Fervo Energy",
+      "event_fingerprint": "doe-4-3b-loan-fervo-project-cape-expansion-utah-1gw-2026-12-23"
     }
   ],
   "version": 2,
