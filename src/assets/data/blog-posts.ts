@@ -7750,6 +7750,27 @@ export const blogPosts: BlogPost[] = [
       "Yukon Municipal Authority",
     ],
   }),
+  createPost({
+    id: 444,
+    slug: "doe-4-3b-loan-fervo-project-cape-expansion-utah",
+    title: "DOE Commits $4.3B Loan for 1GW Fervo Geothermal Expansion",
+    description:
+      "The U.S. Department of Energy announced a conditional $4.3B loan commitment to Fervo Energy for up to 1GW of enhanced geothermal power at Project Cape in Utah.",
+    imageAlt:
+      "Illustration representing a $4.3 billion U.S. Department of Energy loan commitment for Fervo Energy's 1GW enhanced geothermal expansion in Utah",
+    publishedOn: "2026-12-24",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Fervo Energy DOE loan",
+      "Project Cape Expansion Utah",
+      "enhanced geothermal data centers",
+      "Office of Energy Dominance Financing",
+      "1GW geothermal power",
+      "hyperscaler baseload power",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
