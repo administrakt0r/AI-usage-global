@@ -7792,6 +7792,26 @@ export const blogPosts: BlogPost[] = [
       "AI power grid",
     ],
   }),
+  createPost({
+    id: 446,
+    slug: "texas-approves-amazon-vistra-comanche-peak-nuclear-colocation",
+    title: "Texas Approves 1.2 GW Amazon-Vistra Nuclear Co-Location Deal",
+    description:
+      "Texas regulators unanimously approved AWS taking up to 1.2 GW from Vistra's 2.4 GW Comanche Peak nuclear plant under six ERCOT grid-reliability conditions.",
+    imageAlt:
+      "Editorial cover graphic showing nuclear baseload co-location and a 1.2 GW data center power allocation in Texas",
+    publishedOn: "2026-12-25",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Comanche Peak",
+      "Amazon Vistra nuclear deal",
+      "Texas PUCT",
+      "ERCOT co-location",
+      "AI data center nuclear power",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

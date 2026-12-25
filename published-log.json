@@ -4004,6 +4004,15 @@
       "published_on": "2026-12-25",
       "primary_entity": "PJM Interconnection",
       "event_fingerprint": "pjm-2029-2030-capacity-auction-16-3gw-shortfall-2026-12-24"
+    },
+    {
+      "canonical_url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468/",
+      "normalized_url": "https://www.utilitydive.com/news/texas-approves-amazon-vistra-nuclear-co-location-deal/886468",
+      "title": "Texas approves Amazon-Vistra nuclear co-location deal",
+      "normalized_title": "texas approves amazon vistra nuclear co location deal",
+      "published_on": "2026-12-25",
+      "primary_entity": "Public Utility Commission of Texas / Amazon Web Services / Vistra Corp.",
+      "event_fingerprint": "puct-approves-amazon-vistra-comanche-peak-1-2gw-nuclear-colocation-2026-12-22"
     }
   ],
   "version": 2,
