@@ -3995,6 +3995,15 @@
       "published_on": "2026-12-24",
       "primary_entity": "U.S. Department of Energy / Fervo Energy",
       "event_fingerprint": "doe-4-3b-loan-fervo-project-cape-expansion-utah-1gw-2026-12-23"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+      "normalized_url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand",
+      "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "normalized_title": "pjms capacity shortfall more than doubles to 163gw amid surging data center demand",
+      "published_on": "2026-12-25",
+      "primary_entity": "PJM Interconnection",
+      "event_fingerprint": "pjm-2029-2030-capacity-auction-16-3gw-shortfall-2026-12-24"
     }
   ],
   "version": 2,
