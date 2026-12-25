@@ -7771,6 +7771,27 @@ export const blogPosts: BlogPost[] = [
       "hyperscaler baseload power",
     ],
   }),
+  createPost({
+    id: 445,
+    slug: "pjm-capacity-shortfall-16-3gw-data-center-demand",
+    title: "PJM Capacity Shortfall Doubles to 16.3GW on Data Center Demand",
+    description:
+      "PJM's 2029/2030 capacity auction fell 16.3GW short of its reliability target as prices hit the $337.83/MW-day cap and peak demand climbed to 171.9GW.",
+    imageAlt:
+      "Illustration representing PJM Interconnection's 16.3GW capacity shortfall for the 2029/2030 delivery year amid surging data center electricity demand",
+    publishedOn: "2026-12-25",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "PJM capacity auction",
+      "16.3GW shortfall",
+      "data center electricity demand",
+      "PJM reserve margin",
+      "grid reliability 2029/2030",
+      "AI power grid",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
