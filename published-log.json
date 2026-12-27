@@ -4022,6 +4022,15 @@
       "published_on": "2026-12-27",
       "primary_entity": "New York State / Governor Kathy Hochul",
       "event_fingerprint": "ny-hochul-signs-responsible-data-center-development-act-36mw-1m-mw-2026-12-24"
+    },
+    {
+      "canonical_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001325",
+      "normalized_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001325",
+      "title": "Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center and Solar Power Projects",
+      "normalized_title": "hyundai motor group signs investment agreements for saemangeum ai data center and solar power projects",
+      "published_on": "2026-12-27",
+      "primary_entity": "Hyundai Motor Group / Saemangeum",
+      "event_fingerprint": "hyundai-saemangeum-ai-data-center-10t-won-200mw-solar-2026-12-18"
     }
   ],
   "version": 2,

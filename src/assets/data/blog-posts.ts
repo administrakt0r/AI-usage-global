@@ -7833,6 +7833,27 @@ export const blogPosts: BlogPost[] = [
       "data center community investment fund",
     ],
   }),
+  createPost({
+    id: 448,
+    slug: "hyundai-saemangeum-ai-data-center-200mw-solar-2026",
+    title: "Hyundai Locks In $7.4B Saemangeum AI Data Center and 200MW Solar Plant",
+    description:
+      "Hyundai Motor Group signed formal investment agreements in South Korea for a 10 trillion won AI data center targeting 50,000 GPUs alongside a 200MW solar power facility.",
+    imageAlt:
+      "Editorial cover graphic showing Hyundai's Saemangeum AI data center and companion 200MW solar power project in South Korea",
+    publishedOn: "2026-12-27",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Hyundai Saemangeum AI data center",
+      "South Korea AI data center solar",
+      "200MW solar power plant",
+      "HMG AI Data Center",
+      "50,000 GPUs",
+      "industrial AI energy demand",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
