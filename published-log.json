@@ -4013,6 +4013,15 @@
       "published_on": "2026-12-25",
       "primary_entity": "Public Utility Commission of Texas / Amazon Web Services / Vistra Corp.",
       "event_fingerprint": "puct-approves-amazon-vistra-comanche-peak-1-2gw-nuclear-colocation-2026-12-22"
+    },
+    {
+      "canonical_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "normalized_url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "title": "Governor Hochul Signs Nation’s Strongest Data Center Protections into Law",
+      "normalized_title": "governor hochul signs nations strongest data center protections into law",
+      "published_on": "2026-12-27",
+      "primary_entity": "New York State / Governor Kathy Hochul",
+      "event_fingerprint": "ny-hochul-signs-responsible-data-center-development-act-36mw-1m-mw-2026-12-24"
     }
   ],
   "version": 2,

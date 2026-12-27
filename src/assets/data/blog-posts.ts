@@ -7812,6 +7812,27 @@ export const blogPosts: BlogPost[] = [
       "AI data center nuclear power",
     ],
   }),
+  createPost({
+    id: 447,
+    slug: "new-york-signs-36mw-data-center-moratorium-and-1m-mw-fee-law",
+    title: "New York Signs 36MW Data Center Moratorium and $1M/MW Fee Law",
+    description:
+      "New York enacted the Responsible Data Center Development Act, extending its 36MW moratorium, requiring $1M/MW community fees, and ending tax breaks at 20MW.",
+    imageAlt:
+      "Editorial cover graphic showing New York data center moratorium policy and a 36MW capacity threshold",
+    publishedOn: "2026-12-27",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "New York data center moratorium",
+      "Responsible Data Center Development Act",
+      "Kathy Hochul data center law",
+      "36MW data center threshold",
+      "NYPA hydropower data centers",
+      "data center community investment fund",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
