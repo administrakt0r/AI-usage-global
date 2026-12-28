@@ -4040,6 +4040,15 @@
       "published_on": "2026-12-28",
       "primary_entity": "Mythic AI / EnCharge AI",
       "event_fingerprint": "mythic-vanguard-120-tops-per-watt-analog-ai-chips-2027"
+    },
+    {
+      "canonical_url": "https://thetexasdispatch.com/ercot-sb6-backup-supported-curtailable-loads-data-center-curtailment-plan/",
+      "normalized_url": "https://thetexasdispatch.com/ercot-sb6-backup-supported-curtailable-loads-data-center-curtailment-plan",
+      "title": "ERCOT Outlines 30-Minute Emergency Grid Cutoff for Large Data Centers",
+      "normalized_title": "ercot outlines 30 minute emergency grid cutoff for large data centers",
+      "published_on": "2026-12-28",
+      "primary_entity": "ERCOT",
+      "event_fingerprint": "ercot-sb6-30-minute-backup-supported-curtailable-loads-2026-12-22"
     }
   ],
   "version": 2,
