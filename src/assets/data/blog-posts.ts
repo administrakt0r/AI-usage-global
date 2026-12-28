@@ -7875,6 +7875,27 @@ export const blogPosts: BlogPost[] = [
       "LLM inference energy use",
     ],
   }),
+  createPost({
+    id: 450,
+    slug: "ercot-interim-plan-30-minute-curtailment-data-centers",
+    title: "ERCOT Outlines 30-Minute Emergency Grid Cutoff for Large Data Centers",
+    description:
+      "Texas grid operator ERCOT publishes an interim Senate Bill 6 framework to order 75 MW+ data centers with backup generation off the grid within 30 minutes before rolling blackouts.",
+    imageAlt:
+      "Illustration of ERCOT 30-minute emergency grid curtailment framework for large data centers",
+    publishedOn: "2026-12-28",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "ERCOT 30-minute curtailment data centers",
+      "Texas Senate Bill 6 large load",
+      "Backup-Supported Curtailable Loads",
+      "data center backup generation grid emergency",
+      "Texas AI data center electricity demand",
+      "ERCOT Market Notice M-A122226-01",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
