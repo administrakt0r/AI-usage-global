@@ -7854,6 +7854,27 @@ export const blogPosts: BlogPost[] = [
       "industrial AI energy demand",
     ],
   }),
+  createPost({
+    id: 449,
+    slug: "mythic-targets-120-tops-per-watt-with-analog-ai-data-center-chips",
+    title: "Mythic Targets 120 TOPS Per Watt With Analog AI Data Center Chips",
+    description:
+      "Mythic AI targets 120 TOPS per watt with its hybrid analog-digital Vanguard chip in 2027 as EnCharge AI claims 40 TOPS per watt to curb LLM inference power.",
+    imageAlt:
+      "Editorial cover graphic highlighting Mythic's 120 TOPS per watt analog AI chip targeting lower data center inference power",
+    publishedOn: "2026-12-28",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Mythic Vanguard analog AI chip",
+      "120 TOPS per watt AI inference",
+      "EnCharge AI EN100",
+      "analog in-memory computing data centers",
+      "AI data center power efficiency",
+      "LLM inference energy use",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

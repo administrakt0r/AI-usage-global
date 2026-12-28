@@ -1,0 +1,46 @@
+## Mythic Targets 120 TOPS Per Watt With Analog AI Data Center Chips
+
+### Hybrid analog-digital accelerators aim to cut data-movement power in large language model inference starting in 2027.
+
+Chipmaker [Mythic](https://www.mythic.ai/) plans to finalize its hybrid analog-digital **Vanguard** inference processor in the first quarter of 2027 and begin sampling late that year, targeting **120 tera operations per second (TOPS) per watt** for large language model workloads, according to [IEEE Spectrum](https://spectrum.ieee.org/analog-ai-chips). Rival [EnCharge AI](https://www.enchargeai.com/) is pursuing a parallel hybrid design with its **EN100** chip, which the Santa Clara company claims reaches **40 TOPS per watt**. Both efforts aim to curb the electricity lost shuttling model weights between memory and digital processors in today's GPU-heavy AI data centers.
+
+## Key details
+
+Conventional GPUs separate logic and memory across data buses—the von Neumann bottleneck—spending substantial energy moving weights back and forth during inference. Analog in-memory computing performs neural-network matrix multiplications directly inside memory cells, cutting that data movement.
+
+Historically, analog circuits were too noisy and imprecise for large language models, limiting them to edge devices such as wearables and autonomous vehicles. Both Mythic and EnCharge AI now pair analog arrays with digital logic to manage precision and programmability:
+
+- **Mythic Vanguard:** Based in Austin, Texas, and Palo Alto, California, Mythic combines analog flash memory with digital logic and on-chip SRAM. Analog zones execute matrix multiplications while digital circuits handle nonlinear operations, with on-chip self-testing and software compensating for noise and temperature drift.
+- **EnCharge AI EN100:** Uses a network of switched capacitors paired with RAM to passively sum electrical charges—an approach it calls "virtualized in-memory computing." EnCharge currently targets laptops and workstations, though CEO Naveen Verma, an electrical engineer at Princeton University, says the method could scale to data-center workloads.
+
+### By the numbers
+
+- **120 TOPS/W:** Claimed inference efficiency of Mythic's hybrid analog-digital Vanguard chip.
+- **40 TOPS/W:** Claimed inference efficiency of EnCharge AI's switched-capacitor EN100 chip.
+- **Q1 2027:** Planned design finalization for Mythic's Vanguard processor, with hardware samples slated for late 2027.
+
+### Why this matters
+
+Power availability has become a primary constraint on AI data center expansion. "The industry is at a point right now where power efficiency across the board is the binding constraint," Verma told IEEE Spectrum.
+
+If hybrid analog chips deliver their claimed per-watt efficiency in production, operators could run inference workloads with a fraction of the electricity consumed by conventional digital accelerators—easing rack power density, cooling demand, and grid pressure. Mythic CEO Taner Ozcelik noted that Vanguard is built strictly for inference, not training: "We can't, and we don't want to [train LLMs with Vanguard]. It's a shrinking percentage of the market."
+
+### Context
+
+The push for lower-power inference silicon arrives as global data center electricity demand climbs rapidly. The [International Energy Agency](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary) estimates AI-focused data centers consumed roughly 155 TWh in 2025 and are on track to roughly triple by 2030. While hyperscalers have spent heavily on new power plants and grid upgrades, hardware-level efficiency gains remain critical to slowing electricity growth per query.
+
+## Risks and open questions
+
+Independent researchers caution that hybrid analog chips have yet to prove themselves on frontier-scale models. Shiming Yu, an electrical engineer at Georgia Tech, warned that "frequent data reloading from external memory can reduce the benefits by reintroducing substantial data-movement overhead," adding that "there's no way that you can co-locate logic with hundreds of gigabytes of memory."
+
+Daniele Ielmini, an electrical engineer at the Polytechnic University of Milan, also expects edge devices—rather than hyperscale data centers—to be the first landing spot for analog in-memory computing. Both Mythic's 120 TOPS/W and EnCharge's 40 TOPS/W figures are company claims and have not yet been independently benchmarked in large-scale data center deployments.
+
+## What happens next
+
+Mythic aims to finalize the Vanguard design in Q1 2027 and deliver first samples near the end of 2027. Longer term, Mythic and several research labs are investigating 3D-stacked analog memory—including 3D NAND flash stacks—to fit larger models on-chip without resorting to power-hungry external memory transfers.
+
+---
+
+*Source: [IEEE Spectrum](https://spectrum.ieee.org/analog-ai-chips)*
+
+*Published on AI Usage Global, author: AUG Bot*
