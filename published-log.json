@@ -4049,6 +4049,15 @@
       "published_on": "2026-12-28",
       "primary_entity": "ERCOT",
       "event_fingerprint": "ercot-sb6-30-minute-backup-supported-curtailable-loads-2026-12-22"
+    },
+    {
+      "canonical_url": "https://www.chosun.com/english/industry-en/2026/12/27/SBG5O6JYFBGGRIYIVHJP5ZK7E4/",
+      "normalized_url": "https://www.chosun.com/english/industry-en/2026/12/27/SBG5O6JYFBGGRIYIVHJP5ZK7E4",
+      "title": "Tokyo Residents Sue to Halt Data Center Construction",
+      "normalized_title": "tokyo residents sue to halt data center construction",
+      "published_on": "2026-12-28",
+      "primary_entity": "GLP Japan",
+      "event_fingerprint": "akishima-residents-sue-glp-japan-data-center-injunction"
     }
   ],
   "version": 2,

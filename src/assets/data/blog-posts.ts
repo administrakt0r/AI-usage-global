@@ -7896,6 +7896,27 @@ export const blogPosts: BlogPost[] = [
       "ERCOT Market Notice M-A122226-01",
     ],
   }),
+  createPost({
+    id: 451,
+    slug: "tokyo-residents-sue-glp-japan-over-akishima-data-center-complex",
+    title: "Tokyo Residents Sue GLP Japan Over 3.63 TWh Data Center Complex",
+    description:
+      "Akishima residents file Japan's first direct injunction lawsuit against data center developer GLP Japan over an eight-building campus projected to draw 3.63 TWh a year.",
+    imageAlt:
+      "Editorial cover graphic showing legal challenge over GLP Japan's proposed 3.63 TWh Akishima data center complex in Tokyo",
+    publishedOn: "2026-12-28",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "GLP Japan Akishima lawsuit",
+      "Tokyo data center injunction",
+      "Akishima data center electricity",
+      "3.63 TWh data center",
+      "Japan data center opposition",
+      "data center groundwater risk",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
