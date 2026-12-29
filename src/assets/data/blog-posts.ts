@@ -7917,6 +7917,27 @@ export const blogPosts: BlogPost[] = [
       "data center groundwater risk",
     ],
   }),
+  createPost({
+    id: 452,
+    slug: "sk-hynix-starts-8-high-hbm4e-production-with-20-power-cut",
+    title: "SK hynix Starts 8-High HBM4E Production With 20% Power Cut",
+    description:
+      "SK hynix begins early mass production of an 8-high, 32GB HBM4E memory stack claiming over 20% better power efficiency and 16+ Gbps per pin for AI chips.",
+    imageAlt:
+      "Editorial cover graphic highlighting SK hynix 8-high HBM4E memory production with 20% better power efficiency",
+    publishedOn: "2026-12-29",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "SK hynix HBM4E",
+      "8-high HBM4E 32GB",
+      "AI memory power efficiency",
+      "HBM4E mass production",
+      "data center compute efficiency",
+      "1c DRAM MR-MUF",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
