@@ -4085,6 +4085,15 @@
       "published_on": "2026-12-30",
       "primary_entity": "SpaceX",
       "event_fingerprint": "greg-casar-tceq-spacex-43-and-129-gas-turbine-permits-inquiry-2026-12-22"
+    },
+    {
+      "canonical_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "normalized_url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "title": "Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips, Which Were Benefits Of Criminal Conduct",
+      "normalized_title": "megaspeed international pte ltd charged for conspiring to illegally transfer servers containing nvidia chips which were benefits of criminal conduct",
+      "published_on": "2026-12-30",
+      "primary_entity": "Megaspeed International",
+      "event_fingerprint": "singapore-charges-megaspeed-576-nvidia-servers-162m-2026-12-28"
     }
   ],
   "version": 2,
