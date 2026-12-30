@@ -7959,6 +7959,27 @@ export const blogPosts: BlogPost[] = [
       "Cameroon AI data center",
     ],
   }),
+  createPost({
+    id: 454,
+    slug: "lawmaker-probes-texas-permits-for-43-spacex-data-center-gas-turbines",
+    title: "Lawmaker Probes Texas Permits for 43 SpaceX Data Center Gas Turbines",
+    description:
+      "U.S. Rep. Greg Casar probes Texas air permits for 43 SpaceX data center gas turbines in Cameron County and 129 portable turbines in Kleberg County.",
+    imageAlt:
+      "Editorial cover graphic showing 43 SpaceX data center gas turbines and Texas air permit inquiry",
+    publishedOn: "2026-12-30",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "SpaceX Starbase data center",
+      "Greg Casar TCEQ",
+      "Texas gas turbine permits",
+      "Cameron County air permit",
+      "Kleberg County portable turbines",
+      "AI data center power",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
