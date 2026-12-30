@@ -4058,6 +4058,15 @@
       "published_on": "2026-12-28",
       "primary_entity": "GLP Japan",
       "event_fingerprint": "akishima-residents-sue-glp-japan-data-center-injunction"
+    },
+    {
+      "canonical_url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+      "normalized_url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e",
+      "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+      "normalized_title": "sk hynix starts mass production of 8 high hbm4e",
+      "published_on": "2026-12-29",
+      "primary_entity": "SK hynix",
+      "event_fingerprint": "sk-hynix-8-high-32gb-hbm4e-early-mass-production-2026-12-28"
     }
   ],
   "version": 2,
