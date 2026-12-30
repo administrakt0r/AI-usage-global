@@ -4076,6 +4076,15 @@
       "published_on": "2026-12-30",
       "primary_entity": "Cybastion",
       "event_fingerprint": "cybastion-endeavor-energy-africa-power-datacenter-mou-2026-12-29"
+    },
+    {
+      "canonical_url": "https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant",
+      "normalized_url": "https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant",
+      "title": "NEWS: Casar Demands Answers on Texas Permits for SpaceX Gas Plant",
+      "normalized_title": "news casar demands answers on texas permits for spacex gas plant",
+      "published_on": "2026-12-30",
+      "primary_entity": "SpaceX",
+      "event_fingerprint": "greg-casar-tceq-spacex-43-and-129-gas-turbine-permits-inquiry-2026-12-22"
     }
   ],
   "version": 2,
