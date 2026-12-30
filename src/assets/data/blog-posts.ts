@@ -7980,6 +7980,27 @@ export const blogPosts: BlogPost[] = [
       "AI data center power",
     ],
   }),
+  createPost({
+    id: 455,
+    slug: "singapore-charges-megaspeed-over-162m-nvidia-server-transfers",
+    title: "Singapore Charges Megaspeed Over $162M Nvidia Server Transfers",
+    description:
+      "Singapore charges cloud provider Megaspeed International over conspiring to transfer 576 Nvidia AI servers worth $161.84 million to Superphi.",
+    imageAlt:
+      "Editorial cover graphic showing $162M Nvidia AI server transfer charges against Megaspeed in Singapore",
+    publishedOn: "2026-12-30",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Megaspeed International Singapore",
+      "Nvidia H800 server transfers",
+      "Singapore Police Force AI chips",
+      "Aperia International Superphi",
+      "AI compute supply chain",
+      "Nvidia GPU export controls",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
