@@ -7938,6 +7938,27 @@ export const blogPosts: BlogPost[] = [
       "1c DRAM MR-MUF",
     ],
   }),
+  createPost({
+    id: 453,
+    slug: "cybastion-endeavor-energy-africa-data-center-power-mou",
+    title: "Cybastion and Endeavor Energy Partner to Power African AI Data Centers",
+    description:
+      "Cybastion and Endeavor Energy sign an MoU to evaluate dedicated electricity supply for sovereign AI data centers across Africa, though MW targets remain undisclosed.",
+    imageAlt:
+      "Editorial cover graphic highlighting Cybastion and Endeavor Energy partnership to power African AI data centers",
+    publishedOn: "2026-12-30",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "Cybastion Endeavor Energy",
+      "Africa data center power",
+      "sovereign AI data centers",
+      "African grid reliability",
+      "captive power data center",
+      "Cameroon AI data center",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

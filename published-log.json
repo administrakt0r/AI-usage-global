@@ -4067,6 +4067,15 @@
       "published_on": "2026-12-29",
       "primary_entity": "SK hynix",
       "event_fingerprint": "sk-hynix-8-high-32gb-hbm4e-early-mass-production-2026-12-28"
+    },
+    {
+      "canonical_url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "normalized_url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa",
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "normalized_title": "cybastion inks mou with endeavor energy on power and data center projects in africa",
+      "published_on": "2026-12-30",
+      "primary_entity": "Cybastion",
+      "event_fingerprint": "cybastion-endeavor-energy-africa-power-datacenter-mou-2026-12-29"
     }
   ],
   "version": 2,
