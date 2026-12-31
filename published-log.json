@@ -4094,6 +4094,15 @@
       "published_on": "2026-12-30",
       "primary_entity": "Megaspeed International",
       "event_fingerprint": "singapore-charges-megaspeed-576-nvidia-servers-162m-2026-12-28"
+    },
+    {
+      "canonical_url": "https://investors.nrg.com/news-releases/news-release-details/nrg-announces-power-purchase-agreement-and-development-12-gw-new",
+      "normalized_url": "https://investors.nrg.com/news-releases/news-release-details/nrg-announces-power-purchase-agreement-and-development-12-gw-new",
+      "title": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
+      "normalized_title": "nrg announces power purchase agreement and development of 1.2 gw of new natural gas generation in texas",
+      "published_on": "2026-12-31",
+      "primary_entity": "NRG Energy",
+      "event_fingerprint": "nrg-donie-tx-1-2gw-gas-plant-1gw-ai-ppa-2026-12-30"
     }
   ],
   "version": 2,
