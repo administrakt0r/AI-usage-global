@@ -8001,6 +8001,27 @@ export const blogPosts: BlogPost[] = [
       "Nvidia GPU export controls",
     ],
   }),
+  createPost({
+    id: 456,
+    slug: "nrg-plans-1-2gw-texas-gas-plant-for-1gw-ai-data-center-load",
+    title: "NRG Plans 1.2 GW Texas Gas Plant for 1 GW AI Data Center Load",
+    description:
+      "NRG Energy signs a 15-year PPA to build a $3.2 billion, 1.2 GW gas plant near Donie, Texas, dedicating 1 GW to an AI hyperscaler and 200 MW to ERCOT.",
+    imageAlt:
+      "Editorial cover graphic showing NRG's 1.2 GW Donie Texas gas plant for a 1 GW AI data center load",
+    publishedOn: "2026-12-31",
+    readTime: 3,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "NRG Energy Donie Texas",
+      "1.2 GW natural gas plant",
+      "Bring Your Own Power BYOP",
+      "ERCOT AI data center power",
+      "GE Vernova Kiewit TIC",
+      "hyperscaler 15-year PPA",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
