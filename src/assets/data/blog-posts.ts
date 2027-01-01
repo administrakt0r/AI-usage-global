@@ -8022,6 +8022,27 @@ export const blogPosts: BlogPost[] = [
       "hyperscaler 15-year PPA",
     ],
   }),
+  createPost({
+    id: 457,
+    slug: "data-centres-add-0-9-twh-as-uk-power-use-hits-269-twh",
+    title: "Data Centres Add 0.9 TWh as UK Power Use Hits 269 TWh",
+    description:
+      "Carbon Brief finds UK data centres added roughly 0.9 TWh of electricity demand in 2026 as Great Britain power use rose 1.5% to 269 TWh on EVs and heat.",
+    imageAlt:
+      "Editorial cover graphic showing UK data centres adding 0.9 TWh as electricity demand hits 269 TWh",
+    publishedOn: "2027-01-01",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "UK data centre electricity demand",
+      "Carbon Brief 2026 UK analysis",
+      "Great Britain 269 TWh",
+      "NESO 0.8 TWh estimate",
+      "CBRE 200 MW data centres",
+      "UK renewables 49 percent wind",
+    ],
+  }),
 ];
 
 const assertUniqueField = (
