@@ -4103,6 +4103,15 @@
       "published_on": "2026-12-31",
       "primary_entity": "NRG Energy",
       "event_fingerprint": "nrg-donie-tx-1-2gw-gas-plant-1gw-ai-ppa-2026-12-30"
+    },
+    {
+      "canonical_url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "normalized_url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "normalized_title": "analysis evs data centres and summer heat lifts uk electricity use again in 2026",
+      "published_on": "2027-01-01",
+      "primary_entity": "Carbon Brief / NESO / UK Data Centres",
+      "event_fingerprint": "carbon-brief-uk-2026-electricity-269twh-data-centres-0-9twh"
     }
   ],
   "version": 2,
