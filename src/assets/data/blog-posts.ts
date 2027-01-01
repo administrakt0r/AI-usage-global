@@ -8043,6 +8043,27 @@ export const blogPosts: BlogPost[] = [
       "UK renewables 49 percent wind",
     ],
   }),
+  createPost({
+    id: 458,
+    slug: "california-ab-2469-ab-2619-data-center-water-laws-take-effect",
+    title: "California Data Center Water Laws Take Effect January 1",
+    description:
+      "California's AB 2469 and AB 2619 take effect January 1, 2027, requiring 20-year water supply assessments, developer-funded upgrades, and annual perjury-backed reporting.",
+    imageAlt:
+      "Editorial cover graphic showing California AB 2469 and AB 2619 data center water laws taking effect January 1, 2027",
+    publishedOn: "2027-01-01",
+    readTime: 4,
+    featured: false,
+    category: AI_USAGE,
+    keywords: [
+      "California AB 2469 data center water",
+      "California AB 2619 water reporting",
+      "data center 20-year water supply assessment",
+      "data center cooling water regulation",
+      "California data center permitting 2027",
+      "urban water management planning data centers",
+    ],
+  }),
 ];
 
 const assertUniqueField = (

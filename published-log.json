@@ -4112,6 +4112,15 @@
       "published_on": "2027-01-01",
       "primary_entity": "Carbon Brief / NESO / UK Data Centres",
       "event_fingerprint": "carbon-brief-uk-2026-electricity-269twh-data-centres-0-9twh"
+    },
+    {
+      "canonical_url": "https://legiscan.com/CA/text/AB2469/id/3459423",
+      "normalized_url": "https://legiscan.com/CA/text/AB2469/id/3459423",
+      "title": "California AB 2469 and AB 2619 Data Center Water Laws Take Effect",
+      "normalized_title": "california ab 2469 and ab 2619 data center water laws take effect",
+      "published_on": "2027-01-01",
+      "primary_entity": "California Legislature / AB 2469 / AB 2619",
+      "event_fingerprint": "california-ab-2469-ab-2619-data-center-water-laws-effective-2027-01-01"
     }
   ],
   "version": 2,
